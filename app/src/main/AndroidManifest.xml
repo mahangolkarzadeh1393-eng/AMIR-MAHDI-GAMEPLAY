@@ -2,6 +2,8 @@
     <application
         android:theme="@android:style/Theme.Material.Light.NoActionBar"
         android:label="AMIR MAHDI GAMEPLAY"
+        android:icon="@mipmap/ic_launcher"
+        android:roundIcon="@mipmap/ic_launcher_round"
         android:usesCleartextTraffic="true">
         <activity
             android:name=".MainActivity"
